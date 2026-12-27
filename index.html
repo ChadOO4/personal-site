@@ -15,6 +15,7 @@
   <meta name="twitter:card" content="summary">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0c121a">
   <link rel="stylesheet" href="style.css">
 
   <script type="application/ld+json">
@@ -54,10 +55,14 @@
     </div>
   </header>
 
-  <main id="top">
-    <section class="hero">
+  <main>
+    <section class="hero" id="top">
+      <img class="valley" src="images/valley.svg" alt="" aria-hidden="true">
+      <div class="dots" aria-hidden="true"></div>
+      <canvas id="waves" aria-hidden="true"></canvas>
+
       <div class="wrap hero-inner">
-        <img class="portrait" src="images/profile.jpg" alt="Portrait of Chaudhry Farhan Ahmed" width="160" height="160" onerror="this.style.display='none'">
+        <img class="portrait" src="images/profile.jpg" alt="Portrait of Chaudhry Farhan Ahmed" width="150" height="150" onerror="this.style.display='none'">
         <div>
           <p class="eyebrow">Software engineering student &middot; Founder</p>
           <h1>Chaudhry Farhan Ahmed</h1>
@@ -69,17 +74,20 @@
           </p>
         </div>
       </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About"></a>
     </section>
 
-    <section id="about" class="wrap">
-      <h2>About</h2>
+    <section id="about" class="wrap block reveal">
+      <span class="kicker">01 &middot; About</span>
+      <h2>Building real things for real people</h2>
       <p>I'm a software engineering student and the founder of HandyRoutes. I started HandyRoutes to provide reliable local services in Cambridge and to put something back into the community we work in.</p>
       <p>I'm also building HandyRoutes' own booking platform, from online booking and quotes to customer and staff areas and secure payments, so I get to design, build and run real software for a real business at the same time.</p>
       <p>Longer term, my focus is robotics, especially humanoid and advanced robotics, with computer vision as a research interest.</p>
     </section>
 
-    <section id="handyroutes" class="wrap">
-      <h2>HandyRoutes</h2>
+    <section id="handyroutes" class="wrap block reveal">
+      <span class="kicker">02 &middot; HandyRoutes</span>
+      <h2>Local services, built to grow</h2>
       <p>HandyRoutes serves Cambridge and Cambridgeshire with three services, and the aim is to support people well beyond Cambridge over time.</p>
       <div class="cards">
         <div class="card"><h3>Cleaning</h3><p>Pick a time and we confirm the final price.</p></div>
@@ -89,27 +97,37 @@
       <p><a href="https://handyroutes.co.uk">handyroutes.co.uk</a></p>
     </section>
 
-    <section id="building" class="wrap">
-      <h2>What I'm building</h2>
+    <section id="building" class="wrap block reveal">
+      <span class="kicker">03 &middot; Stack</span>
+      <h2>What I'm building with</h2>
       <ul class="tags">
         <li>C#</li><li>ASP.NET Core</li><li>Entity Framework</li><li>MySQL</li><li>Docker</li><li>Stripe</li><li>HTML &amp; CSS</li><li>JavaScript</li><li>Git</li>
       </ul>
-      <p>The platform is built step by step in the open, with role-based access, two-step login for admins, quote and booking flows, and secure payments on the way.</p>
+      <p>The platform is built step by step, with role-based access, two-step login for admins, quote and booking flows, and secure payments on the way.</p>
     </section>
 
-    <section id="robotics" class="wrap">
+    <section id="robotics" class="wrap block reveal">
+      <span class="kicker">04 &middot; Direction</span>
       <h2>Robotics and computer vision</h2>
       <p>This is where I'm heading. I'm learning the foundations now and will publish what I build here and on <a href="https://github.com/ChadOO4">GitHub</a>, with code, photos and short write-ups.</p>
+      <div class="vision" aria-hidden="true">
+        <div class="scan"></div>
+        <div class="bbox b1"><span>learning &middot; foundations</span></div>
+        <div class="bbox b2"><span>building &middot; small projects</span></div>
+        <div class="bbox b3"><span>aiming for &middot; research</span></div>
+      </div>
       <p class="note">Projects will appear here as I build them.</p>
     </section>
 
-    <section id="community" class="wrap">
-      <h2>Community</h2>
+    <section id="community" class="wrap block reveal">
+      <span class="kicker">05 &middot; Community</span>
+      <h2>Giving back, by design</h2>
       <p>Community support is part of the HandyRoutes plan from the start. I'm building a way for customers and supporters to contribute to HandyRoutes community projects in Cambridgeshire, with the money and the results shared openly.</p>
     </section>
 
-    <section id="contact" class="wrap">
-      <h2>Contact</h2>
+    <section id="contact" class="wrap block reveal">
+      <span class="kicker">06 &middot; Contact</span>
+      <h2>Get in touch</h2>
       <p>The best way to reach me is through <a href="https://www.linkedin.com/in/chaudhryfarhanahmed">LinkedIn</a>. For HandyRoutes services, visit <a href="https://handyroutes.co.uk">handyroutes.co.uk</a>.</p>
     </section>
   </main>
@@ -119,5 +137,6 @@
       <p>&copy; 2026 Chaudhry Farhan Ahmed</p>
     </div>
   </footer>
+  <script src="site.js"></script>
 </body>
 </html>
